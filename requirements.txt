@@ -1,0 +1,9 @@
+demoparser2
+pandas
+numpy
+polars
+pyarrow
+PySide6
+pillow
+pyinstaller
+zstandard

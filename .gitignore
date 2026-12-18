@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# your data when running from the scripts (read demos, settings, app.log)
+cache/
+out/
+
+# build output
+build/
+dist/
+installer/
+
+# made by scripts/export_defaults.py from your own demos (rebuild it when you need it)
+assets/defaults/
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# demos and logs (big, and they hold other players' names)
+*.dem
+*.dem.info
+*.log
+
+# files the app writes next to itself
+start_trace.txt
+start_error.txt
+selftest.txt
+portable.txt
+
+# never upload keys or tokens
+.env
+*.key
